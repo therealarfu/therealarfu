@@ -2,4 +2,6 @@
 * curso.dev
 * competitive programming
 * CS50web
-* Math
+* CS50ai
+* Linear Algebra
+* Calculus
